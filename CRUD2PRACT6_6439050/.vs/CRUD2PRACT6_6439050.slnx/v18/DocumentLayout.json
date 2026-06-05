@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Daniela\\Desktop\\PRACTICA6\\CRUD2PRACT6_6439050\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E20F00C3-B346-45C0-BCA9-896750CFF35F}|CRUD2PRACT6_6439050.csproj|C:\\Users\\Daniela\\Desktop\\PRACTICA6\\CRUD2PRACT6_6439050\\menuprincipal.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E20F00C3-B346-45C0-BCA9-896750CFF35F}|CRUD2PRACT6_6439050.csproj|solutionrelative:menuprincipal.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E20F00C3-B346-45C0-BCA9-896750CFF35F}|CRUD2PRACT6_6439050.csproj|c:\\users\\daniela\\desktop\\practica6\\crud2pract6_6439050\\materia.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E20F00C3-B346-45C0-BCA9-896750CFF35F}|CRUD2PRACT6_6439050.csproj|solutionrelative:materia.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E20F00C3-B346-45C0-BCA9-896750CFF35F}|CRUD2PRACT6_6439050.csproj|C:\\Users\\Daniela\\Desktop\\PRACTICA6\\CRUD2PRACT6_6439050\\materia.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E20F00C3-B346-45C0-BCA9-896750CFF35F}|CRUD2PRACT6_6439050.csproj|solutionrelative:materia.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E20F00C3-B346-45C0-BCA9-896750CFF35F}|CRUD2PRACT6_6439050.csproj|C:\\Users\\Daniela\\Desktop\\PRACTICA6\\CRUD2PRACT6_6439050\\alumno.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{E20F00C3-B346-45C0-BCA9-896750CFF35F}|CRUD2PRACT6_6439050.csproj|solutionrelative:alumno.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E20F00C3-B346-45C0-BCA9-896750CFF35F}|CRUD2PRACT6_6439050.csproj|C:\\Users\\Daniela\\Desktop\\PRACTICA6\\CRUD2PRACT6_6439050\\alumno.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E20F00C3-B346-45C0-BCA9-896750CFF35F}|CRUD2PRACT6_6439050.csproj|solutionrelative:alumno.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MATERIA.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Daniela\\Desktop\\PRACTICA6\\CRUD2PRACT6_6439050\\MATERIA.aspx.cs",
+              "RelativeDocumentMoniker": "MATERIA.aspx.cs",
+              "ToolTip": "C:\\Users\\Daniela\\Desktop\\PRACTICA6\\CRUD2PRACT6_6439050\\MATERIA.aspx.cs",
+              "RelativeToolTip": "MATERIA.aspx.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAswHAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T04:36:01.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MATERIA.aspx",
+              "DocumentMoniker": "C:\\Users\\Daniela\\Desktop\\PRACTICA6\\CRUD2PRACT6_6439050\\MATERIA.aspx",
+              "RelativeDocumentMoniker": "MATERIA.aspx",
+              "ToolTip": "C:\\Users\\Daniela\\Desktop\\PRACTICA6\\CRUD2PRACT6_6439050\\MATERIA.aspx",
+              "RelativeToolTip": "MATERIA.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-03T13:46:09.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ALUMNO.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Daniela\\Desktop\\PRACTICA6\\CRUD2PRACT6_6439050\\ALUMNO.aspx.cs",
+              "RelativeDocumentMoniker": "ALUMNO.aspx.cs",
+              "ToolTip": "C:\\Users\\Daniela\\Desktop\\PRACTICA6\\CRUD2PRACT6_6439050\\ALUMNO.aspx.cs",
+              "RelativeToolTip": "ALUMNO.aspx.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwCIAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T17:24:52.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ALUMNO.aspx",
+              "DocumentMoniker": "C:\\Users\\Daniela\\Desktop\\PRACTICA6\\CRUD2PRACT6_6439050\\ALUMNO.aspx",
+              "RelativeDocumentMoniker": "ALUMNO.aspx",
+              "ToolTip": "C:\\Users\\Daniela\\Desktop\\PRACTICA6\\CRUD2PRACT6_6439050\\ALUMNO.aspx",
+              "RelativeToolTip": "ALUMNO.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-03T13:45:56.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MENUPRINCIPAL.aspx",
+              "DocumentMoniker": "C:\\Users\\Daniela\\Desktop\\PRACTICA6\\CRUD2PRACT6_6439050\\MENUPRINCIPAL.aspx",
+              "RelativeDocumentMoniker": "MENUPRINCIPAL.aspx",
+              "ToolTip": "C:\\Users\\Daniela\\Desktop\\PRACTICA6\\CRUD2PRACT6_6439050\\MENUPRINCIPAL.aspx",
+              "RelativeToolTip": "MENUPRINCIPAL.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-03T13:45:38.873Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

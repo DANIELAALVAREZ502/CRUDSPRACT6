@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Daniela\\Desktop\\PRACTICA6\\CRUD3PRACT6_6439050\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33A49E47-2800-4247-9AC9-5783695C4A83}|CRUD3PRACT6_6439050.csproj|C:\\Users\\Daniela\\Desktop\\PRACTICA6\\CRUD3PRACT6_6439050\\formtrabajador.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{33A49E47-2800-4247-9AC9-5783695C4A83}|CRUD3PRACT6_6439050.csproj|solutionrelative:formtrabajador.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33A49E47-2800-4247-9AC9-5783695C4A83}|CRUD3PRACT6_6439050.csproj|c:\\users\\daniela\\desktop\\practica6\\crud3pract6_6439050\\formtrabajador.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33A49E47-2800-4247-9AC9-5783695C4A83}|CRUD3PRACT6_6439050.csproj|solutionrelative:formtrabajador.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33A49E47-2800-4247-9AC9-5783695C4A83}|CRUD3PRACT6_6439050.csproj|C:\\Users\\Daniela\\Desktop\\PRACTICA6\\CRUD3PRACT6_6439050\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{33A49E47-2800-4247-9AC9-5783695C4A83}|CRUD3PRACT6_6439050.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Daniela\\Desktop\\PRACTICA6\\CRUD3PRACT6_6439050\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\Users\\Daniela\\Desktop\\PRACTICA6\\CRUD3PRACT6_6439050\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-06-05T05:49:48.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FORMTRABAJADOR.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Daniela\\Desktop\\PRACTICA6\\CRUD3PRACT6_6439050\\FORMTRABAJADOR.aspx.cs",
+              "RelativeDocumentMoniker": "FORMTRABAJADOR.aspx.cs",
+              "ToolTip": "C:\\Users\\Daniela\\Desktop\\PRACTICA6\\CRUD3PRACT6_6439050\\FORMTRABAJADOR.aspx.cs",
+              "RelativeToolTip": "FORMTRABAJADOR.aspx.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAowAoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T05:37:38.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FORMTRABAJADOR.aspx",
+              "DocumentMoniker": "C:\\Users\\Daniela\\Desktop\\PRACTICA6\\CRUD3PRACT6_6439050\\FORMTRABAJADOR.aspx",
+              "RelativeDocumentMoniker": "FORMTRABAJADOR.aspx",
+              "ToolTip": "C:\\Users\\Daniela\\Desktop\\PRACTICA6\\CRUD3PRACT6_6439050\\FORMTRABAJADOR.aspx",
+              "RelativeToolTip": "FORMTRABAJADOR.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-05T05:15:19.363Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
